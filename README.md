@@ -1,51 +1,81 @@
-###  **WELCOME TO MY PROJECTS!** 
+### **WELCOME TO MY PROJECTS!**
 
-<h3 align="left">Backend Software Developer</h3>
+# Hi, I'm Ricardo Almada 
 
-Backend engineer with 3+ years of experience building and maintaining production-ready backend services and APIs. I mainly work with Java (Spring Boot) and Python (FastAPI), focusing on clean architecture, performance, and maintainability.
+<h3 align="left">Junior Software Developer · QA Testing · Technical Documentation</h3>
 
-I've built cloud-oriented backend systems using asynchronous processing, Docker, and well-structured databases such as PostgreSQL, MySQL, and MongoDB. I have hands-on experience implementing JWT-based authentication and role-based access control for secure APIs.
+I have completed the coursework for Computer Systems Engineering at Universidad Autónoma de Aguascalientes and am completing the graduation process.
 
-While backend is my core focus, I've also collaborated with frontend applications using Angular, React, and Next.js, integrating APIs and third-party services to deliver reliable end-to-end solutions.
+My project experience includes web applications for sales, product management, equipment loans, and insurance operations. I have worked with **Angular, Java, Spring Boot, and Supabase**, and used **AppSheet** for business process management and automation.
 
+During my professional internship at **ClinikIA**, I performed functional testing, reproduced and documented software defects in Excel, and created technical documentation and manuals to support the development team.
+
+I am continuing my **Python** training through Cisco Networking Academy and exploring **artificial intelligence and large language models**. I am looking for junior opportunities where I can contribute to software development, quality assurance, and business applications.
 
 <p align="left">
-  <a href="https://github.com/Carlos-Marrugo">
-    <img src="https://komarev.com/ghpvc/?username=Carlos-Marrugo" alt="Visitas al perfil" />
+  <a href="https://github.com/RicardoAD17">
+    <img src="https://komarev.com/ghpvc/?username=RicardoAD17&amp;color=blue&amp;style=flat" alt="Profile views" />
   </a>
-  <a href="https://github.com/Carlos-Marrugo?tab=followers">
-    <img alt="GitHub seguidores" src="https://img.shields.io/github/followers/Carlos-Marrugo?style=flat&logo=github">
+  <a href="https://github.com/RicardoAD17?tab=followers">
+    <img src="https://img.shields.io/github/followers/RicardoAD17?style=flat&amp;logo=github" alt="GitHub followers" />
+  </a>
+  <a href="https://www.linkedin.com/in/ricardo-almada-321933297/">
+    <img src="https://img.shields.io/badge/LinkedIn-Ricardo%20Almada-0A66C2?style=flat" alt="Connect with Ricardo on LinkedIn" />
   </a>
 </p>
-
 
 ## **Technologies and tools I have worked with**
 
 <p align="left">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="50" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/spring/spring-original.svg" width="50" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="50" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" width="50" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original.svg" width="50" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="50" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angularjs/angularjs-original.svg" width="50" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="50" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="50" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="50" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" width="50" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="50" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-plain.svg" width="50" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" width="50" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="45" height="45" alt="Java" title="Java" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" width="45" height="45" alt="Spring Boot" title="Spring Boot" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angularjs/angularjs-original.svg" width="45" height="45" alt="Angular" title="Angular" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="45" height="45" alt="TypeScript" title="TypeScript" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="45" height="45" alt="JavaScript" title="JavaScript" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="45" height="45" alt="Python" title="Python" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kotlin/kotlin-original.svg" width="45" height="45" alt="Kotlin" title="Kotlin" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" width="45" height="45" alt="C++" title="C++" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/supabase/supabase-original.svg" width="45" height="45" alt="Supabase" title="Supabase" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="45" height="45" alt="Git" title="Git" />
 </p>
 
+**Other tools** · AppSheet, Node.js, Excel, and Word.
 
-## 📺 Some of my Youtube Channel Videos
+## **QA and technical documentation**
 
-<!-- BEGIN YOUTUBE-CARDS -->
-[![Desarrollando una API REST con Spring Boot](https://ytcards.demolab.com/?id=3RKWGMjbJR4&title=Desarrollando+una+API+REST+con+Spring+Boot&lang=es&timestamp=1751899205&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1283 "Desarrollando una API REST con Spring Boot")](https://youtu.be/3RKWGMjbJR4?si=yFxKxbmQIieiksdt)
-[![Desarrollo Web con Angular y Spring Boot](https://ytcards.demolab.com/?id=_0lhVKp4VZs&title=Desarrollo+Web+con+Angular+y+Spring+Boot&lang=es&timestamp=1750868400&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=851 "Desarrollo Web con Angular y Spring Boot")](https://youtu.be/_0lhVKp4VZs?si=VJ9oJGxN3WJx1d5T)
-[![Microservicios con Spring Cloud](https://ytcards.demolab.com/?id=OmAhz54UuFo&title=Microservicios+con+Spring+Cloud&lang=es&timestamp=1750462931&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=41 "Microservicios con Spring Cloud")](https://youtu.be/OmAhz54UuFo?si=bnradVLPVDjj5BZc)
-[![Autenticación JWT con Spring Security](https://ytcards.demolab.com/?id=UEzArbU7q7o&title=Autenticación+JWT+con+Spring+Security&lang=es&timestamp=1749850211&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=902 "Autenticación JWT con Spring Security")](https://youtu.be/UEzArbU7q7o?si=mi4AoMC_NKEMU3NN)
-[![Desplegando en AWS con Docker](https://ytcards.demolab.com/?id=4Wa743X4MbI&title=Desplegando+en+AWS+con+Docker&lang=es&timestamp=1749744375&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=630 "Desplegando en AWS con Docker")](https://youtu.be/4Wa743X4MbI?si=PXYqbn3zXsmFyYRX)
-[![Patrones de Diseño en Java](https://ytcards.demolab.com/?id=8ZAz7p9DpIU&title=Patrones+de+Diseño+en+Java&lang=es&timestamp=1749052814&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1096 "Patrones de Diseño en Java")](https://youtu.be/8ZAz7p9DpIU?si=Q6BYwQM7g16EdTFc)
-<!-- END YOUTUBE-CARDS -->
+- Functional testing of web applications.
+- Reproduction and analysis of software defects.
+- Issue reporting and tracking in Excel.
+- Technical manuals and documentation for development teams.
+
+## **Selected projects**
+
+### [Compiler and IDE in Python](https://github.com/RicardoAD17/Compilador-python)
+
+An academic team project combining a **PyQt6 interface**, language analysis, code generation, and execution through a **virtual machine implemented in C**. The repository includes sample programs, test inputs, expected outputs, and test scripts.
+
+### Óptica Occhiali — Sales and branch management
+
+Developed a point-of-sale and branch management application using **Angular, Spring Boot, and Supabase**. My work included the frontend and backend for managing sales and branch transactions. My participation ended in **July 2026**.
+
+### Insurance management with AppSheet
+
+Participated in an application for managing **customers, insurance policies, and receipts**, including financial projections and payment visualization. This project is in development.
+
+### [Android application with Kotlin](https://github.com/RicardoAD17/ProyectoProgramaci-nMovil)
+
+An academic mobile development project built with **Kotlin and Android Studio**.
+
+## **Training and current learning**
+
+- **AWS Academy Cloud Foundations** — AWS Academy.
+- **Academia de Microservicios** — NTT DATA.
+- **Prompting responsable: maximiza la IA en tu negocio** — Santander Open Academy.
+- **Python** — ongoing training through Cisco Networking Academy.
+- **AI and LLMs** — exploring fundamentals and practical applications.
+
+## **Let's connect**
+
+I am based in **Aguascalientes, Mexico**, and available for full-time opportunities.
+
+[Connect with me on LinkedIn](https://www.linkedin.com/in/ricardo-almada-321933297/)
