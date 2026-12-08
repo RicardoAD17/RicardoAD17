@@ -49,13 +49,20 @@ I am continuing my **Python** training through Cisco Networking Academy and expl
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" width="45" height="45" alt="Linux" title="Linux fundamentals" />
   <img src="https://img.shields.io/badge/Virtualization-Virtual_Machines-6F42C1?style=flat" alt="Virtual machine fundamentals" />
   <img src="https://img.shields.io/badge/Networking-Fundamentals-007ACC?style=flat" alt="Networking fundamentals" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="45" height="45" alt="Docker" title="Docker" />
+  <img src="https://img.shields.io/badge/Virtualization-VirtualBox-6F42C1?style=flat" alt="VirtualBox" title="VirtualBox" />
+  <img src="https://img.shields.io/badge/Networking-Wireshark-1679A7?style=flat" alt="Wireshark" title="Wireshark" />
+  <img src="https://img.shields.io/badge/Networking-Cisco_Packet_Tracer-007ACC?style=flat" alt="Cisco Packet Tracer" title="Cisco Packet Tracer" />
   <img src="https://img.shields.io/badge/AWS_Academy-Cloud_Foundations-FF9900?style=flat" alt="AWS Academy cloud foundations training" />
   <img src="https://img.shields.io/badge/AWS_Academy-Cloud_Security_Foundations-232F3E?style=flat" alt="AWS Academy cloud security foundations training" />
 </p>
 
 - **Virtualization** — foundational knowledge of virtual machines.
+- **Virtualization** — experience using VirtualBox for virtual machine environments.
 - **Linux** — foundational knowledge of Linux environments.
 - **Networking** — computer networking fundamentals.
+- **Networking** — computer networking fundamentals, with experience using Wireshark and Cisco Packet Tracer.
+- **Containers** — Docker.
 - **Cloud and security** — foundational training through AWS Academy Cloud Foundations and Cloud Security Foundations.
 
 ## **Project management and agile practices**
