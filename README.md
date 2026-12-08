@@ -1,6 +1,6 @@
 ### **WELCOME TO MY PROJECTS!**
 
-# Hi, I'm Ricardo Almada 
+# Hi, I'm Ricardo Almada 👋
 
 <h3 align="left">Junior Software Developer · QA Testing · Technical Documentation</h3>
 
@@ -11,6 +11,7 @@ My project experience includes web applications for sales, product management, e
 During my professional internship at **ClinikIA**, I performed functional testing, reproduced and documented software defects in Excel, and created technical documentation and manuals to support the development team.
 
 I am continuing my **Python** training through Cisco Networking Academy and exploring **artificial intelligence and large language models**. I am looking for junior opportunities where I can contribute to software development, quality assurance, and business applications.
+
 <p align="left">
   <a href="https://github.com/RicardoAD17">
     <img src="https://komarev.com/ghpvc/?username=RicardoAD17&amp;color=blue&amp;style=flat" alt="Profile views" />
@@ -24,7 +25,6 @@ I am continuing my **Python** training through Cisco Networking Academy and expl
 </p>
 
 ## **Technologies and tools I have worked with**
-
 
 <p align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="45" height="45" alt="Java" title="Java" />
@@ -43,12 +43,33 @@ I am continuing my **Python** training through Cisco Networking Academy and expl
 
 **Other tools** · AppSheet, Node.js, Excel, and Word.
 
+## **Infrastructure, networking, and cloud foundations**
+
+<p align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" width="45" height="45" alt="Linux" title="Linux fundamentals" />
+  <img src="https://img.shields.io/badge/Virtualization-Virtual_Machines-6F42C1?style=flat" alt="Virtual machine fundamentals" />
+  <img src="https://img.shields.io/badge/Networking-Fundamentals-007ACC?style=flat" alt="Networking fundamentals" />
+  <img src="https://img.shields.io/badge/AWS_Academy-Cloud_Foundations-FF9900?style=flat" alt="AWS Academy cloud foundations training" />
+  <img src="https://img.shields.io/badge/AWS_Academy-Cloud_Security_Foundations-232F3E?style=flat" alt="AWS Academy cloud security foundations training" />
+</p>
+
+- **Virtualization** — foundational knowledge of virtual machines.
+- **Linux** — foundational knowledge of Linux environments.
+- **Networking** — computer networking fundamentals.
+- **Cloud and security** — foundational training through AWS Academy Cloud Foundations and Cloud Security Foundations.
+
 ## **Project management and agile practices**
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Extreme_Programming-XP-6F42C1?style=flat" alt="Extreme Programming (XP)" title="Extreme Programming (XP)" />
+  <img src="https://img.shields.io/badge/Process-OpenUP-007ACC?style=flat" alt="OpenUP" title="OpenUP" />
+  <img src="https://img.shields.io/badge/Framework-Scrum-00897B?style=flat" alt="Scrum framework" title="Scrum framework" />
+</p>
 
 - **Jira and Trello** — project organization and task tracking.
 - **Extreme Programming (XP) and OpenUP** — application of agile and iterative software development methodologies.
 - **Scrum** — use of the framework to organize collaborative software development.
-- 
+
 ## **QA and technical documentation**
 
 - Functional testing of web applications.
@@ -74,11 +95,15 @@ Participated in an application for managing **customers, insurance policies, and
 
 An academic mobile development project built with **Kotlin and Android Studio**.
 
-## **Training and current learning**
+## **Completed training and badges**
 
 - **AWS Academy Cloud Foundations** — AWS Academy.
+- **[AWS Academy Graduate — Cloud Security Foundations — Training Badge](https://www.credly.com/go/wHds03Hq)** — AWS Academy, 20 training hours.
 - **Academia de Microservicios** — NTT DATA.
 - **Prompting responsable: maximiza la IA en tu negocio** — Santander Open Academy.
+
+## **Current learning**
+
 - **Python** — ongoing training through Cisco Networking Academy.
 - **AI and LLMs** — exploring fundamentals and practical applications.
 
