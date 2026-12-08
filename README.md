@@ -11,9 +11,6 @@ My project experience includes web applications for sales, product management, e
 During my professional internship at **ClinikIA**, I performed functional testing, reproduced and documented software defects in Excel, and created technical documentation and manuals to support the development team.
 
 I am continuing my **Python** training through Cisco Networking Academy and exploring **artificial intelligence and large language models**. I am looking for junior opportunities where I can contribute to software development, quality assurance, and business applications.
-
-
-## **QA and technical documentation**
 <p align="left">
   <a href="https://github.com/RicardoAD17">
     <img src="https://komarev.com/ghpvc/?username=RicardoAD17&amp;color=blue&amp;style=flat" alt="Profile views" />
