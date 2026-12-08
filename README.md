@@ -13,12 +13,6 @@ During my professional internship at **ClinikIA**, I performed functional testin
 I am continuing my **Python** training through Cisco Networking Academy and exploring **artificial intelligence and large language models**. I am looking for junior opportunities where I can contribute to software development, quality assurance, and business applications.
 
 
-## **Project management and agile practices**
-
-- **Jira and Trello** — project organization and task tracking.
-- **Extreme Programming (XP) and OpenUP** — application of agile and iterative software development methodologies.
-- **Scrum** — use of the framework to organize collaborative software development.
-
 ## **QA and technical documentation**
 <p align="left">
   <a href="https://github.com/RicardoAD17">
@@ -34,6 +28,7 @@ I am continuing my **Python** training through Cisco Networking Academy and expl
 
 ## **Technologies and tools I have worked with**
 
+
 <p align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="45" height="45" alt="Java" title="Java" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" width="45" height="45" alt="Spring Boot" title="Spring Boot" />
@@ -45,10 +40,18 @@ I am continuing my **Python** training through Cisco Networking Academy and expl
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" width="45" height="45" alt="C++" title="C++" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/supabase/supabase-original.svg" width="45" height="45" alt="Supabase" title="Supabase" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="45" height="45" alt="Git" title="Git" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jira/jira-original.svg" width="45" height="45" alt="Jira" title="Jira" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/trello/trello-original.svg" width="45" height="45" alt="Trello" title="Trello" />
 </p>
 
 **Other tools** · AppSheet, Node.js, Excel, and Word.
 
+## **Project management and agile practices**
+
+- **Jira and Trello** — project organization and task tracking.
+- **Extreme Programming (XP) and OpenUP** — application of agile and iterative software development methodologies.
+- **Scrum** — use of the framework to organize collaborative software development.
+- 
 ## **QA and technical documentation**
 
 - Functional testing of web applications.
